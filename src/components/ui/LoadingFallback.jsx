@@ -1,6 +1,6 @@
 /** @format */
 import Lottie from "lottie-react";
-import pokeballAnim from "../../assets/lottie/pokeball.json";
+import pokeballAnim from "../../assets/lottie/Pokeball.json";
 
 export default function LoadingFallback() {
   return (
